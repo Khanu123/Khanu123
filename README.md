@@ -17,6 +17,9 @@ I'm a **Cyber Security graduate (BSc, 2:1, Anglia Ruskin University)** with pene
 
 | Project | What to review |
 | :--- | :--- |
+| **[Threat-Hunting Case Files](https://github.com/Khanu123/threat-hunting-case-files)** | Four investigations of **real recorded attack telemetry** (OTRF Security-Datasets): LSASS dumping, Empire Run-key persistence, a remote scheduled task, and the Event Log service disabled. Each has a full incident report, SPL/KQL hunts and reproducible Python evidence. Start with [case 02](https://github.com/Khanu123/threat-hunting-case-files/blob/main/cases/02-runkey-persistence-empire/report.md). |
+| **[Sigma Detection Pipeline](https://github.com/Khanu123/sigma-detection-pipeline)** | Detection-as-code: 9 Sigma rules tested against real attack logs and documented false-positive cases, auto-converted to Splunk SPL and KQL in CI. See the [coverage table](https://github.com/Khanu123/sigma-detection-pipeline/blob/main/docs/coverage.md). |
+| **[Phishing Triage Automation](https://github.com/Khanu123/phishing-triage-automation)** | SOAR-style triage of reported emails: IOC extraction, VirusTotal / AbuseIPDB / URLhaus enrichment, explainable scoring and a ready-to-paste ticket. See an [example ticket](https://github.com/Khanu123/phishing-triage-automation/blob/main/docs/example-tickets/invoice-attachment.md). |
 | **[Sentinel SOC Dashboard](https://github.com/Khanu123/sentinel-soc-dashboard)** | Alert triage, 30-minute correlation windows, ATT&CK context, and exportable reports. Start with the [investigation exercise](https://github.com/Khanu123/sentinel-soc-dashboard/blob/main/docs/validation/investigation.md). |
 | **[Splunk Detection Lab](https://github.com/Khanu123/splunk-detection-lab)** | SPL searches for brute force, password spraying, and unusual privileged logins. Includes synthetic logs, Python validation, and an [analyst playbook](https://github.com/Khanu123/splunk-detection-lab/blob/main/docs/analyst-playbook.md). |
 | **[Insider Threat Detection](https://github.com/Khanu123/insider-threat-detection-final-project)** | University project exploring behavioural anomalies with Isolation Forest and Random Forest. Review the [sample analyst report](https://github.com/Khanu123/insider-threat-detection-final-project/blob/main/docs/SAMPLE_ANALYST_REPORT.md) and documented limitations. |
@@ -31,7 +34,7 @@ The same exercise exposed alerts being merged across different days. The revised
 
 [Read the investigation](https://github.com/Khanu123/sentinel-soc-dashboard/blob/main/docs/validation/investigation.md) · [Inspect the results](https://github.com/Khanu123/sentinel-soc-dashboard/blob/main/docs/validation/extended-results.json) · [View CI](https://github.com/Khanu123/sentinel-soc-dashboard/actions)
 
-> These are reproducible synthetic lab results, not operational detection accuracy. Live Splunk and Microsoft Sentinel query validation remains pending. The public insider-threat project uses a small sanitised sample.
+> The SOC dashboard and Splunk lab results are reproducible synthetic exercises, not operational detection accuracy; the threat-hunting case files and Sigma rules are tested against real recorded attack telemetry from a lab domain. Live Splunk and Microsoft Sentinel query execution remains pending. The public insider-threat project uses a small sanitised sample.
 
 **Input quality:** strict row validation, exact-event deduplication, and explicit partial-load diagnostics. The scenario fixture accounts for all 15 rows: 11 accepted alerts, one duplicate, and three rejected rows.
 
@@ -44,7 +47,7 @@ The same exercise exposed alerts being merged across different days. The revised
 | Investigation and false-positive review | [Three contrasting cases](https://github.com/Khanu123/sentinel-soc-dashboard/blob/main/docs/validation/walkthrough.md) |
 | Python input handling and testing | [Validation module](https://github.com/Khanu123/sentinel-soc-dashboard/blob/main/src/sentinel_soc_dashboard/ingestion.py) · [34-test suite](https://github.com/Khanu123/sentinel-soc-dashboard/blob/main/tests) |
 | Correlation and reporting | [30-minute grouping and HTML escaping](https://github.com/Khanu123/sentinel-soc-dashboard/blob/main/src/sentinel_soc_dashboard/core.py) |
-| Detection logic | [SPL searches](https://github.com/Khanu123/splunk-detection-lab/tree/main/spl) · [KQL queries](https://github.com/Khanu123/microsoft-sentinel-siem-lab/tree/main/kql) |
+| Detection logic | [Tested Sigma rules](https://github.com/Khanu123/sigma-detection-pipeline/tree/main/rules) · [SPL searches](https://github.com/Khanu123/splunk-detection-lab/tree/main/spl) · [KQL queries](https://github.com/Khanu123/microsoft-sentinel-siem-lab/tree/main/kql) |
 | Reproducible setup | [Clean-install walkthrough](https://github.com/Khanu123/sentinel-soc-dashboard/blob/main/docs/validation/walkthrough.md) |
 
 <details>
@@ -81,4 +84,4 @@ Additional Forage simulations cover phishing, risk assessment, and IAM.
 
 ---
 
-**Next:** document live SIEM query execution, test against richer telemetry, and validate the cloud deployment.
+**Next:** run the detections in a live Splunk / Sentinel tenant, build a home SOC lab (Wazuh + Sysmon + Atomic Red Team), and validate the cloud deployment.
