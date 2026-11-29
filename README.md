@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://khanu123.github.io/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://khanu123.github.io/assets/Umar_Khan_Cyber_Security_CV_Updated.pdf"><strong>Download CV</strong></a> &nbsp; · &nbsp;
+  <a href="https://khanu123.github.io/assets/UKM_CV.pdf"><strong>Download CV</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/umar-khan-muhammad-0200b524a/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
   <a href="mailto:Umargreat2004@gmail.com"><strong>Email</strong></a>
 </p>
