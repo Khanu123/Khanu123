@@ -7,7 +7,7 @@
   <a href="mailto:Umargreat2004@gmail.com"><strong>Email</strong></a>
 </p>
 
-Cyber Security graduate (BSc, 2:1) with penetration-testing experience, looking for a **junior SOC analyst** role in Crawley or London. UK settled status, no sponsorship needed.
+Cyber Security graduate (BSc, 2:1) with penetration-testing experience, looking for a **junior SOC analyst** role in Crawley or London. Full UK right to work, no sponsorship needed.
 
 ### Start here
 
