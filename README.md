@@ -14,6 +14,7 @@ Cyber Security graduate (BSc, 2:1) with penetration-testing experience, looking 
 - **[Threat-Hunting Case Files](https://github.com/Khanu123/threat-hunting-case-files)**: four investigations of real recorded attack logs, each written up as an incident report.
 - **[Sigma Detection Pipeline](https://github.com/Khanu123/sigma-detection-pipeline)**: detection rules tested against real attacks, converted to Splunk and KQL.
 - **[Phishing Triage Automation](https://github.com/Khanu123/phishing-triage-automation)**: turns a reported email into a scored, ready-to-paste ticket.
+- **[AI Phishing Analyst](https://github.com/Khanu123/ai-phishing-analyst)**: an AI agent that investigates reported emails, with guardrails so hidden prompt injection can't talk it out of a phishing verdict.
 
 **Tools:** Splunk · Microsoft Sentinel / KQL · Sigma · Sysmon · MITRE ATT&CK · Python · Nmap · Burp Suite
 
